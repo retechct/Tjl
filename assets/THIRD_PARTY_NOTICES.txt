@@ -1,0 +1,7 @@
+shirt-baked.glb
+Source: https://github.com/Starklord17/threejs-t-shirt
+Copyright (c) 2023 MaxSM
+License: MIT
+
+The complete MIT license for the source asset is available at:
+https://github.com/Starklord17/threejs-t-shirt/blob/main/LICENSE

@@ -1,0 +1,8 @@
+.git/
+.vite/
+.vercel/
+projects-case-studies/
+node_modules/
+dist/
+*.log
+
